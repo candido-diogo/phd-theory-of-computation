@@ -4,6 +4,12 @@
 
 This repository presents coursework in **Theory of Computation** (*Teoria da Computação — TC*), completed during my PhD in Informatics at the University of Brasília (UnB), Brazil.
 
+## Course archive | Acervo da disciplina
+
+- [Roteiro de estudos](course/roteiro-de-estudos.md)
+- [Exercícios resolvidos — listas manuscritas (32 páginas)](exercises/README.md)
+- [Bibliografia](references/README.md)
+
 ## Project — Subset Sum Problem
 
 [View the original course presentation (PDF)](docs/subset-sum-presentation.pdf)
@@ -38,4 +44,4 @@ The pseudopolynomial running time depends on the numeric value of the target t, 
 
 ## Project status
 
-Completed doctoral coursework, maintained for educational and historical purposes. The presentation is a public copy of the original slides, with the student registration number removed. Course handouts and personal academic records are not distributed here.
+Completed doctoral coursework, maintained for educational and historical purposes. The presentation is a public copy of the original slides, with the student registration number removed. The study archive includes the author's handwritten exercises; books and third-party handouts are referenced rather than republished.
